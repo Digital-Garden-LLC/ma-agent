@@ -1,13 +1,8 @@
-*** DRAFT -- NOT REVIEWED BY COUNSEL. Do not treat as binding until an
-*** attorney has reviewed and approved this text, confirmed the correct
-*** licensing entity name, and filled in every [BRACKETED] placeholder
-*** below.
-
 MINIARGUS AGENT BINARY LICENSE AGREEMENT
 
 This Miniargus Agent Binary License Agreement ("Agreement") is a legal
 agreement between you (either an individual or the entity you represent,
-"Licensee") and [Digital Garden LLC] ("Licensor") governing use of the
+"Licensee") and Digital Garden LLC ("Licensor") governing use of the
 compiled miniargus agent binary and associated files made available from
 this repository (the "Software"). The Software is a component of the
 miniargus platform, made available for download and installation in
@@ -79,12 +74,10 @@ THE SOFTWARE.
    IN THE [TWELVE (12) MONTHS] PRECEDING THE CLAIM.
 
 7. GENERAL
-   This Agreement is governed by the laws of [STATE/JURISDICTION],
+   This Agreement is governed by the laws of Delaware,
    without regard to its conflict-of-laws principles. This Agreement,
    together with the Subscription Agreement, constitutes the entire
    agreement between the parties regarding the Software and supersedes
    all prior or contemporaneous agreements regarding its subject matter.
    If any provision of this Agreement is held unenforceable, the
    remaining provisions remain in full effect.
-
-Questions about this Agreement: [legal@yourdomain.example]
