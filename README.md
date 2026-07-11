@@ -4,12 +4,6 @@ Binary distribution point for the miniargus agent — the process you run on
 a host to collect metrics, tail logs, and receive spans/events from a
 miniargus SDK.
 
-**This repo has no source code.** miniargus's agent source is closed
-(built from a private repo); what lands here is compiled release
-binaries, published automatically by CI whenever a new agent version
-ships. If you're looking for the agent's source or want to build it
-yourself, you don't have access to that repo — talk to whoever manages
-your miniargus deployment.
 
 ## Install
 
@@ -51,8 +45,4 @@ sha256sum -c miniargus-agent-linux-amd64.tar.gz.sha256
 ## License
 
 The agent binary is proprietary, distributed under a limited license to
-install and run it in connection with an active miniargus subscription —
-not open source, unlike the `ma-go`/`ma-php` SDKs. See [LICENSE](LICENSE).
-
-**[LICENSE](LICENSE) is currently a draft awaiting legal review** —
-placeholder terms, not yet binding.
+install and run it in connection with an active miniargus subscription. See [LICENSE](LICENSE).
